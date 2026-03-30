@@ -1,4 +1,4 @@
-const API = "http://localhost:5000";
+const API = "https://ai-feedback-app-5ch0.onrender.com";
 
 async function submitFeedback() {
   const name = document.getElementById("name").value;
